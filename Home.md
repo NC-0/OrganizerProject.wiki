@@ -13,6 +13,7 @@
 3. Run script "TableStructure_code.sql"
 4. Configure tomcat catalina.bat file, in section %LOGGING_MANAGER% add: "-Duser.language=en -Duser.region=US"
 5. Configure tomcat server.xml file, enable SSL to port "8443" and scheme "https"
-6. Build with maven
-7. Install
+6. Add to resource folder these libs : bootstrap, jquery, fullcalendar
+7. Build with maven
+8. Install
 
