@@ -1,11 +1,13 @@
 ## Welcome to the OrganizerProject wiki!
 
 **Required software:**
-+1. Oracle 11 xe
-+2. Tomcat 8
-+3. Java 1.7
+
+1. Oracle 11 xe
+2. Tomcat 8
+3. Java 1.7
 
 **Preparation install**
+
 1. Create database "organizer"
 2. Grant permissions to database: "resource,connect,create trigger,administer database trigger,create session,create job"
 3. Run script "TableStructure_code.sql"
